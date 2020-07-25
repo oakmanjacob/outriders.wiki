@@ -2,12 +2,12 @@
 
 ### Adventures
 * [Eyes Everywere]()
-* [Dragon Prophesy Seems Meh]()
-* [Vob Vhe Vilder]()
+* [Werelanterns, Warehouses and Where is the Sorcerer?]()
+* [A Midsummer Knight's Dream]()
 * [Torch the Keep]()
 * [Haggard in the Dagger Woods]()
 * [Blood Sport]()
-* [Live Die Repeat]()
+* [What in Reincarnation?]()
 * [...and Eyes and Ears and Mouth and Nose]()
 
 ### Locations
