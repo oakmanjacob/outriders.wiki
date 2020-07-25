@@ -1,38 +1,10 @@
 # Welcome to the Outriders Wiki
 
-Here we can coordinate our notes on our campaign in the continent of Khorvaire.
+Here we can coordinate our notes on our campaign in the continent of Khorvaire. It should be fairly easy to create and edit pages.
 
-## Table of Contents
-### Locations
-* [Breland]()
-  * [Sharn]()
-* [Aundair]()
-  * [Fairhaven]()
-* [Eldeen Reaches]()
-  * [Greenheart]()
-* [Thrane]()
+## Important Notes
+This is a place to play the other side of DnD, feel free to get deep into the worldbuilding. We can use this to chronicle what is actually canon in our adventures while also adding new elements which may or may not be canonized depending on whether Aiden thinks they're cool. It may be a good idea to mark what content is actually canon<sup>1</sup>.    
+\
 
-### Creatures and Races
-* [Warforged]()
-* [Kalashtar]()
-
-### Powerful Families
-* [Boromar Clan]()
-* [House Cannith]()
-* [Koratana's Fam]()
-* [Ir'Tain]()
-
-### Player Characters
-* [Koratana]()
-* [Morton B Cannith]()
-* [Sacravindica]()
-* [Todge]()
-  * [Iggy]()
-
-### Other Characters
-* [Norgam]()
-
-
-### Eberron Lore
-Much information can be found in the fan [Eberron Wiki](https://eberron.fandom.com/wiki/Eberron_Wiki)
-* [History Quick Reference]()
+ 
+#### 1: This is canon because I said so
