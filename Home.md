@@ -8,4 +8,5 @@ This is a place to play the other side of DnD, feel free to get deep into the wo
 
  
 ***
+## Citations
 <a id="1"><sub><sup>1: This is canon because I said so</sup></sub></a>
