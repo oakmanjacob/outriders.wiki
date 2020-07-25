@@ -1,0 +1,1 @@
+Morton Cannith, also known as Sir Morton of the (Silver Flame)[] as well as Morton Borton, is a dumb twink cleric who somehow can't understand people dispute having 16 Wisdom and normal Charisma.
