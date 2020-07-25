@@ -1,14 +1,14 @@
 ## Table of Contents
 
 ### Adventures
-* [Eyes Everywere]()
-* [Werelanterns, Warehouses and Where is the Sorcerer?]()
-* [A Midsummer Knight's Dream]()
-* [Torch the Keep]()
-* [Haggard in the Dagger Woods]()
-* [Blood Sport]()
-* [What in Reincarnation?]()
-* [...and Eyes and Ears and Mouth and Nose]()
+* Eyes Everywere
+* Werelanterns, Warehouses and Where is the Sorcerer?
+* A Midsummer Knight's Dream
+* Torch the Keep
+* Haggard in the Dagger Woods
+* Blood Sport
+* What in Reincarnation?
+* ...and Eyes and Ears and Mouth and Nose
 
 ### Locations
 * Breland
@@ -26,20 +26,20 @@
 ### Powerful Families
 * Boromar Clan
 * [House Cannith](House-Cannith)
-* [Koratana's Fam]()
-* [Ir'Tain]()
+* Koratana's Fam
+* Ir'Tain
 
 ### Player Characters
-* [Koratana]()
+* Koratana
 * [Morton B Cannith]()
-* [Sacravindica]()
-* [Todge]()
-  * [Iggy]()
+* Sacravindica
+* Todge
+  * Iggy
 
 ### Other Characters
-* [Norgam]()
+* Norgam
 
 
 ### Eberron Lore
 Much information can be found in the fan [Eberron Wiki](https://eberron.fandom.com/wiki/Eberron_Wiki)
-* [History Quick Reference]()
+* History Quick Reference
