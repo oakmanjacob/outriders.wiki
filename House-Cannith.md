@@ -1,7 +1,7 @@
 # House Cannith
 
 [Fan Wiki Article](https://eberron.fandom.com/wiki/House_Cannith)   
-House Cannith is one of the Dragonmarked Houses originally stationed in [Cyre]() which was destroyed along with most of their wealth in the [Mourning]().
+House Cannith is one of the Dragonmarked Houses originally stationed in Cyre which was destroyed along with most of their wealth in the Mourning.
 
 ## Cannith Sub-Families
 
@@ -13,11 +13,11 @@ The Bloodsteel Canniths are known as the greatest weapon and armor smiths in all
 
 ### Carbide
 
-The Carbide Canniths are known for creating incredibly precise and sharp tools. They maintain some of the best stocked and efficient workshops in all of Khorvaire. This precision has also allowed for them to be uniquely skilled in designing artillery. There are tales of an entire army being destroyed when a foolish noble decided he wanted to take a Cannith workshop.
+The Carbide Canniths are known for creating incredibly precise and sharp tools. They maintain some of the best stocked and efficient workshops in all of Khorvaire. This precision has also allowed for them to be uniquely skilled in designing artillery. There are tales of an entire legion being routed when a foolish noble decided he wanted to take a fully stocked Carbide Cannith workshop compound. There are many smaller workshops scattered across Khorvaire where Carbide Canniths find great joy in creating high quality mundane items.
 
 ### Everbright
 
-The Everbright Canniths, named from one of their greatest yet somewhat underappreciated inventions, the Everbright Lantern. They tend to be deeply involved in education and research. Often losing track of time and going many days without eating or sleeping as they are deep in their work in labs where the light never dims. They're often seen with dark bags under their eyes drinking way too much coffee. The Everbrights were heavily invested in Cyre because not only was it the house seat but it was also the main campus of the Cannith 
+The Everbright Canniths, named from one of their greatest yet somewhat underappreciated inventions, the Everbright Lantern. They tend to be deeply involved in education and research. Often losing track of time and going many days without eating or sleeping as they are deep in their work in labs where the light never dims. They're often seen with dark bags under their eyes drinking way too much coffee. The Everbrights maintained a secret academic capital in Cyre which was fortified and self sufficient to the point where it was basically a massive fallout shelter. Many Everbrights were trapped here on the day of mourning and if the mourning was unable to pierce all of the seals, they could still be alive in there. Due to the heavy losses suffered from this, the Everbright Canniths are no longer a large political force in the family.
 
 ### Grove
 
