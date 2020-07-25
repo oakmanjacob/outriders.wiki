@@ -9,14 +9,22 @@ House Cannith, due to its size and long history, is not just one family line but
 
 ### Bloodsteel
 
-The Bloodsteel Canniths are known as the greatest weapon and armor smiths in all of Khorvaire. Famed hero weapons of old were primarily commissioned from the greatest artisans of the Bloodsteel family. These items were so expertly balanced and tailor made for their users that some would even remark that they felt like a part of their body being returned to them rather than receiving anything new. Some of the more experimental Bloodsteels have even turned to body modification in the form of implants and trying to use the same technology which allowed for the [warforged](Warforged) to make prosthetics and power armor. 
+The Bloodsteel Canniths are known as the greatest weapon and armor smiths in all of Khorvaire. Famed hero weapons of old were primarily commissioned from the greatest artisans of the Bloodsteel family. These items were so expertly balanced and tailor made for their users that some would even remark that they felt like a part of their body being returned to them rather than receiving anything new. Some of the more experimental Bloodsteels have even turned to body modification in the form of implants and trying to use the same technology which allowed for the warforged to make prosthetics and power armor. The Bloodsteel Canniths are also the most militaristic Cannith sub-family utilizing their superior weaponry to excel in combat. 
 
 ### Carbide
 
+The Carbide Canniths are known for creating incredibly precise and sharp tools. They maintain some of the best stocked and efficient workshops in all of Khorvaire. This precision has also allowed for them to be uniquely skilled in designing artillery. There are tales of an entire army being destroyed when a foolish noble decided he wanted to take a Cannith workshop.
+
 ### Everbright
+
+The Everbright Canniths, named from one of their greatest yet somewhat underappreciated inventions, the Everbright Lantern. They tend to be deeply involved in education and research. Often losing track of time and going many days without eating or sleeping as they are deep in their work in labs where the light never dims. They're often seen with dark bags under their eyes drinking way too much coffee. The Everbrights were heavily invested in Cyre because not only was it the house seat but it was also the main campus of the Cannith 
 
 ### Grove
 
+The Grove Canniths, looked down on by some for a long time as mere cabinet makers amassed great skill as woodworkers. They showed their true power when after perfecting the art of growing trees specifically for certain part they stumbled across a method for binding life into their woodwork such that it had a level of self healing. as muscle and sinew which was one of the key pieces to creating warforged. As far as anyone knows, this entire subfamily was killed in the mourning.
+
 ### Silversight
+
+The Silversight Canniths were originally known for traveling far and wide seeking rare materials. They have since become heavily specialized in trade and finance managing the vast trade networks of the house. They also were the catalyst for the partnership with house Orien to create the lightning rails with the original deal allowing Canniths to transport goods at cost with the idea that this would be a huge boon considering how much was being produced pre-mourning. Now Cannith doesn't get much value at all from this deal and it doesn't even serve to give them much of an edge over the other houses because rates have gone down across the board now that there's a ton of empty cargo space. Not a single Silversight Cannith died in the mourning although some met grizzly fates when trade deals fell through.
 
 ## Extra Notes
