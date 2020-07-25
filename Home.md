@@ -4,7 +4,8 @@ Here we can coordinate our notes on our campaign in the continent of Khorvaire. 
 
 ## Important Notes
 This is a place to play the other side of DnD, feel free to get deep into the worldbuilding. We can use this to chronicle what is actually canon in our adventures while also adding new elements which may or may not be canonized depending on whether Aiden thinks they're cool. It may be a good idea to mark what content is actually canon<sup>1</sup>.    
-\
+
 
  
-#### 1: This is canon because I said so
+***
+1: This is canon because I said so
