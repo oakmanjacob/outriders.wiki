@@ -1,5 +1,3 @@
-# The Children Kaldesh
-
 The Children Kaldesh are a group of magically gifted children who work together to cast powerful magical spells.
 
 ## Individuals
