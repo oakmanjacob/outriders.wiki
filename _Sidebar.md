@@ -38,6 +38,7 @@
 
 ### Other Characters
 * Norgam
+* [The Children Kaldesh](The-Children-Kaldesh)
 
 
 ### Eberron Lore
