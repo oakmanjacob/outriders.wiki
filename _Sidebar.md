@@ -18,6 +18,7 @@
 * Eldeen Reaches
   * Greenheart
 * Thrane
+* Droaam
 
 ### Creatures and Races
 * Warforged
