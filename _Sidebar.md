@@ -29,6 +29,7 @@
 * [House Cannith](House-Cannith)
 * Koratana's Fam
 * Ir'Tain
+* House Junter
 
 ### Player Characters
 * Koratana
