@@ -12,7 +12,7 @@
 
 ### Locations
 * Breland
-  * <Sharn>
+  * [Sharn](Sharn)
 * Aundair
   * Fairhaven
 * Eldeen Reaches
