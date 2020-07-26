@@ -42,7 +42,7 @@
 * Adventurer's Guild
   * Sumara / Summer / Korranor ?
   * Lily
-* The Silver Flame
+* [Church of the Silver Flame](Church-of-the-Silver-Flame)
   * Ethana Moor
 
 
