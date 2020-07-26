@@ -42,6 +42,8 @@
 * Adventurer's Guild
   * Sumara / Summer / Korranor ?
   * Lily
+* The Silver Flame
+  * Ethana Moor
 
 
 ### Player Characters
@@ -60,7 +62,6 @@
 ### Other Characters
 * [Norgam](Norgam)
 * [The Children Kaldesh](The-Children-Kaldesh)
-* Ethana Moor
 * Eshina Volaxis
 * Kilk
 * Oljai
