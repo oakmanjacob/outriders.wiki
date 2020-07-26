@@ -38,7 +38,7 @@
   * Iggy
 
 ### Other Characters
-* Norgam
+* [Norgam](Norgam)
 * [The Children Kaldesh](The-Children-Kaldesh)
 
 
