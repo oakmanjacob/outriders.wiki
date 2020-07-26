@@ -1,4 +1,4 @@
-Sharn is a multi-tiered city in Breland.
+Sharn is a multi-tiered city in Breland boasting the highest population in all of Khorvaire, possibly even in all of Eberron.
 
 ## External Sources
 
