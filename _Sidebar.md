@@ -46,3 +46,5 @@
 ### Eberron Lore
 Much information can be found in the fan [Eberron Wiki](https://eberron.fandom.com/wiki/Eberron_Wiki)
 * History Quick Reference
+
+Also apparently there's 12 moons or at least that's what I have written here.
