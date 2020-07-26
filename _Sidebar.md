@@ -13,6 +13,9 @@
 ### Locations
 * Breland
   * [Sharn](Sharn)
+  * First Tower
+  * Flame Keep
+  * Torch Keep
 * Aundair
   * Fairhaven
 * Eldeen Reaches
@@ -24,12 +27,22 @@
 * Warforged
 * Kalashtar
 
-### Powerful Families
+### Powerful Groups
 * Boromar Clan
 * [House Cannith](House-Cannith)
 * Koratana's Fam
 * Ir'Tain
+  * Seliria Ir'Tain
+  * Dalia Ir'Tain
+  * Cariana Ir'Tain
 * House Junter
+* Daask
+* House Vidales
+* House Jerasco
+* Adventurer's Guild
+  * Sumara / Summer / Korranor ?
+  * Lily
+
 
 ### Player Characters
 * Koratana
@@ -38,9 +51,19 @@
 * Todge
   * Iggy
 
+### Dream Characters
+* Ward
+* Vil
+* Zimia
+* I don't have the last one's name written down
+
 ### Other Characters
 * [Norgam](Norgam)
 * [The Children Kaldesh](The-Children-Kaldesh)
+* Ethana Moor
+* Eshina Volaxis
+* Kilk
+* Oljai
 
 
 ### Eberron Lore
