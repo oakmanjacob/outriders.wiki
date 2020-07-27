@@ -8,7 +8,7 @@
 * Haggard in the Dagger Woods
 * Blood Sport
 * What in Reincarnation?
-* ...and Eyes and Ears and Mouth and Nose
+* [...and Eyes and Ears and Mouth and Nose](Mission-8)
 
 ### Locations
 * Breland
