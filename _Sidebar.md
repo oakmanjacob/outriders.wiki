@@ -1,5 +1,5 @@
 ## Table of Contents
-
+[Home](Home)
 ### Adventures
 * Eyes Everywere
 * Werelanterns, Warehouses and Where is the Sorcerer?
