@@ -48,7 +48,7 @@
 
 ### Player Characters
 * Koratana
-* [Morton Cannith](Morton-Cannith)
+* [Morton](Morton-Cannith)
 * Sacravindica
 * Todge
   * Iggy
