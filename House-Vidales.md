@@ -1,0 +1,1 @@
+House Vidales has the mark of handling and is great with animals.
