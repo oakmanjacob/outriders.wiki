@@ -38,7 +38,7 @@
 * House Junter
 * Daask
 * House Vidales
-* House Jerasco
+* [House Jerasco](House-Jerasco)
 * Adventurer's Guild
   * Sumara / Summer / Korranor ?
   * Lily
