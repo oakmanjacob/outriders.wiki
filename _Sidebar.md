@@ -17,7 +17,7 @@
   * Flame Keep
   * Torch Keep
 * Aundair
-  * Fairhaven
+  * [Fairhaven](Fairhaven)
 * Eldeen Reaches
   * Greenheart
 * Thrane
