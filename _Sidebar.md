@@ -37,7 +37,7 @@
   * Cariana Ir'Tain
 * House Junter
 * Daask
-* House Vidales
+* [House Vidales](House-Vidales)
 * [House Jerasco](House-Jerasco)
 * Adventurer's Guild
   * Sumara / Summer / Korranor ?
