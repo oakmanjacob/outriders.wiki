@@ -71,6 +71,7 @@
 
 ### Eberron Lore
 [Timeline](Timeline)
+[Magic](Magic)
 
 Much information can be found in the fan [Eberron Wiki](https://eberron.fandom.com/wiki/Eberron_Wiki)
 * History Quick Reference
