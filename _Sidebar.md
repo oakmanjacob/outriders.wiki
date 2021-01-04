@@ -23,6 +23,7 @@
   * Greenheart
 * Thrane
 * Droaam
+* [Cyre](Cyre)
 
 ### Creatures and Races
 * Warforged
