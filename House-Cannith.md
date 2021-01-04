@@ -1,6 +1,8 @@
 [Fan Wiki Article](https://eberron.fandom.com/wiki/House_Cannith)    
 House Cannith is one of the Dragonmarked Houses originally stationed in Cyre which was destroyed along with most of their wealth in the Mourning.
 
+House Cannith are just a bunch of engineers. They handle most manufacturing in Khorvare. They mostly don't churn out super highly magical items. 
+
 ## Cannith Sub-Families
 
 House Cannith, due to its size and long history, is not just one family line but instead composed of many lineages. These are dominated by five main sub-families: The Bloodsteel Canniths, The Carbide Canniths, The Everbright Canniths, The Grove Canniths and The Silversight Canniths. Members of these subfamilies will use the surname Cannith when interacting with those outside of the house but will use their subfamily surnames internally. There have always been rivalries between groups within the family but these have always been for the most part friendly. Despite any rivalries, Canniths have always been known to come together against any outside force. This solidarity still exists after the Mourning but it's been stretched very thin.
