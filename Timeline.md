@@ -14,7 +14,7 @@ Houses will not control kingdoms, they get to own estates
 
 1000 Years ago Galifar unites the kingdom and create the United Kingdom of Galifar, This is also known as 0YK (Year of the Kingdom). The nations are all named after his children who ruled them.
 
-40YK rulership has been passed to the eldest daughter, Cyra
+40YK rulership has been passed to the eldest daughter, Cyre
 
 53YK Galifar dies
 
@@ -40,8 +40,8 @@ Houses will not control kingdoms, they get to own estates
 
 993YK The new Keeper of the Silver Flame, Jaela Daran, is chosen at age 6.    
 
-15th Olarune 994YK Morton Leaves Cyra
-20th Olarune 994YK Cyra is destroyed in the Mourning.
+15th Olarune 994YK Morton Leaves Cyre
+20th Olarune 994YK Cyre is destroyed in the Mourning.
 
 996YK The treaty of Thronehold officially ends The Last War. House Cannith is ordered to destroy all the creation forges and the Warforged are granted their freedom.    
 
