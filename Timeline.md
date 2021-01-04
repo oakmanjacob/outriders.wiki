@@ -30,5 +30,23 @@ Houses will not control kingdoms, they get to own estates
 
 882YK The Silver Crusade is ended by keeper Jovar Daran because they realized it was pretty shameful and they got carried away. Decided to stop being genocidal maniacs. The crusade alienated shifters who were also killed indiscriminately during the crusade.    
 
+894YK The Last War begins, the king is dead and all their children fight over the kingdom
+
+959YK The first Warforged Titans are developed and deployed with a high level of automation. They are gargantuan. Several stories tall.    
+
+969YK House Cannith perfects the modern era Warforged   
+
+11th of Zarantyr 976YK Morton is Born    
+
+993YK The new Keeper of the Silver Flame, Jaela Daran, is chosen at age 6.    
+
+15th Olarune 994YK Morton Leaves Cyra
+20th Olarune 994YK Cyra is destroyed in the Mourning.
+
+996YK The treaty of Thronehold officially ends The Last War. House Cannith is ordered to destroy all the creation forges and the Warforged are granted their freedom.    
+
+1st of Zarantyr 998YK  
+
+
 
 
