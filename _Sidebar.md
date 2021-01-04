@@ -68,6 +68,8 @@
 
 
 ### Eberron Lore
+[Timeline](Timeline)
+
 Much information can be found in the fan [Eberron Wiki](https://eberron.fandom.com/wiki/Eberron_Wiki)
 * History Quick Reference
 
