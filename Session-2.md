@@ -1,0 +1,3 @@
+Imagine, if you will, a ragtag group of four, delving deep into the sewers of Sharn, bordering the Cogs, seeking to stop a ritual that a Kilk asked you to investigate. Taking care of some cultists along the way, you arrived at the Hub of is network of tunnels, stumbling upon seven cultists, a spectator, and a three-eyed Kilk. You managed to easily take care of the cultists, skewer the spectator, and bind this Kilk, taking them with you as you continued to explore these passageways. You came to a door, through which you entered a room, seemingly the main base of these cultists. 
+
+It is thus we begin, with people scattered about the room investigating, as Morton pulls aside the curtain.
