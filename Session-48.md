@@ -13,10 +13,10 @@ The church was built to honor [Boldrei, the sovereign of Hall and Hearth](https:
 
 We found two piles of beads that looked like orbies.
 
-### Blue Beads
+- Blue Beads
 Useful for purifying water
 
-### Orange Beads
+- Orange Beads
 One bead is the equivalent to one day of rations. This is effectively like one goodberry without the 1hp healing.
 
 After several days, the wind died down and we had to dig our way out... Todge had to dig us out. In doing this, Todge took a level of exhaustion.
